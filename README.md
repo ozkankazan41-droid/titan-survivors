@@ -58,7 +58,7 @@ I use Unity 6, 2D URP and C#. My Unity editor tools help me set up game content,
 
 ## Who made it
 
-I'm **Özkan Kazan**, a barista in Istanbul who makes games at night. I lead the design, choose the art, playtest and tune the game. I use **Claude** from Anthropic to help with coding in Unity.
+I'm **Özkan Kazan**, a barista in Istanbul who makes games at night. I lead the design, choose the art, playtest and tune the game.
 
 I use this repository to share information and images from the game.
 
