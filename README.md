@@ -5,8 +5,7 @@
 <h1 align="center">Titan Survivors</h1>
 
 <p align="center">
-  A roguelite horde-survival game for iPhone, iPad and Android.<br>
-  <b>Launching December 11, 2026</b> on the App Store and Google Play.
+  A roguelite horde-survival game for iPhone, iPad and Android.
 </p>
 
 <p align="center">
@@ -17,65 +16,59 @@
 
 ## The game
 
-Pick a hero, build your weapon from the cards you choose, survive the horde for eight minutes, then bring down the titan of the dungeon.
+You steer your hero with one thumb. Attacks are automatic. As you level up, you choose cards that change your attacks and abilities.
+
+The game has **8 playable heroes**, **9 main weapons** and **8 dungeons**. Some heroes unlock as you play. Defeating the Lightning Ronin in the Ancient Forest lets you pick him on your next run.
+
+In a standard run, the dungeon's titan appears when the timer reaches **20:00**.
+
+- The Twin Blades attack in front of you. Their evolution, Solar Eclipse, adds a second pair that attacks behind you.
+- An optional Fate changes the rules for one run. Nomad gives you three extra rerolls and limits you to three skills.
+- Gold pays for permanent upgrades. Rewarded ads are optional.
+
+<details>
+<summary>Gameplay clips and screenshots</summary>
+
+Some images may show an earlier version of the game.
 
 <p align="center">
-  <img src="media/horde.gif" alt="Minute six in the Glacier Realm, during a Blood Moon" width="270">
+  <img src="media/horde.gif" alt="Horde gameplay clip" width="270">
   &nbsp;
-  <img src="media/boss.gif" alt="The fight with Anubis at minute eight in the Scorching Desert" width="270">
+  <img src="media/boss.gif" alt="Boss fight clip" width="270">
 </p>
-
-- **7 heroes**, each with a signature attack, a skill and an ultimate
-- **9 weapons**, each with its own mechanic, levels and an evolution
-- **8 dungeons** with their own enemies, weather and music, and a titan that arrives at 8:00
-- **Level-up cards** in several rarities, with rerolls, so no two runs build the same
-- **Fates**: optional rules that change a run, such as Glass Cannon
-- **Titan Tree**: permanent upgrades for every hero and weapon, with a free reset
-- **Collection**: an enemy book with a page for each dungeon
-- **Weapon mastery**, daily and weekly quests and a daily gift
-- **8 languages**: English, Turkish, Spanish, French, Italian, Dutch, Japanese and Russian
-- **No forced ads**: an ad only plays when the player picks one, for a second chance, double gold or free gems
-
-## Screenshots
 
 <p align="center">
-  <img src="media/01_horde.jpg" width="200" alt="Survive the horde">
-  <img src="media/02_8_titans.jpg" width="200" alt="Defeat 8 titans">
-  <img src="media/03_power.jpg" width="200" alt="Build your power">
-  <img src="media/04_weapons.jpg" width="200" alt="Evolve your weapons">
+  <img src="media/01_horde.jpg" width="200" alt="Horde gameplay">
+  <img src="media/02_8_titans.jpg" width="200" alt="Titans">
+  <img src="media/03_power.jpg" width="200" alt="Upgrades">
+  <img src="media/04_weapons.jpg" width="200" alt="Weapon evolutions">
 </p>
 <p align="center">
-  <img src="media/05_7_heroes.jpg" width="200" alt="Play as 7 heroes">
-  <img src="media/06_8_dungeons.jpg" width="200" alt="Explore 8 dungeons">
-  <img src="media/07_titan_tree.jpg" width="200" alt="Grow the Titan Tree">
-  <img src="media/08_collection.jpg" width="200" alt="Fill the collection">
+  <img src="media/05_7_heroes.jpg" width="200" alt="Hero roster">
+  <img src="media/06_8_dungeons.jpg" width="200" alt="Dungeons">
+  <img src="media/07_titan_tree.jpg" width="200" alt="Titan Tree">
+  <img src="media/08_collection.jpg" width="200" alt="Collection">
 </p>
+
+</details>
 
 ## How it is built
 
-- **Engine:** Unity 6, 2D URP, C#
-- **Platforms:** iOS and iPadOS (Xcode, TestFlight) and Android (Google Play)
-- **Audio:** boss themes with intros and loops scheduled on the audio clock; dungeon music and ambience generated for the game
-- **Tooling:** Unity editor tools that build content, capture store screenshots and run automated bot playthroughs for balancing
-- **Ads:** AdMob rewarded ads with Google's consent form
+I use Unity 6, 2D URP and C#. My Unity editor tools help me set up game content, capture screenshots and run automated playtests for balance.
 
 ## Who made it
 
-I'm **Özkan Kazan**, a barista in Istanbul who makes games at night. I lead Titan Survivors: the game design, the systems and how they should feel, art direction and asset selection, balance and playtesting, the store pages and the marketing.
+I'm **Özkan Kazan**, a barista in Istanbul who makes games at night. I lead the design, choose the art, playtest and tune the game. I use **Claude** from Anthropic to help with coding in Unity.
 
-The code was written with **Claude**, Anthropic's AI, working in my Unity project under my direction. I decide what gets built, play every build and own the result.
-
-## Status
-
-In closed testing on TestFlight and Google Play. Release: **December 11, 2026**.
-
-This repository is a showcase only. It contains no source code and no game assets.
+I use this repository to share information and images from the game.
 
 ## Credits
 
-- Hero and boss art: **chierit**, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), some frames edited
-- Enemy art: **KBPixelArt**, **MonoPixelArt**, **Clembod**, **Kronovi**, **LuizMelo**
-- Boss music: **AlkaKrab**
-- Fonts: Nunito, Alegreya Sans, Pixelify Sans and M PLUS Rounded 1c, under the SIL Open Font License
+- **chierit** — Hero and boss artwork. The game credits list [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and note that some frames were edited.
+- **vgominho** — Gaijin Samurai
+- **KBPixelArt**, **MonoPixelArt**, **Clembod**, **Kronovi**, **LuizMelo**, **Mattz Art** and **aske4** — Enemy artwork
+- **AlkaKrab** — Boss music
+- **Coucassi** — Monster Sounds
+- **Kenney** — RPG Audio
 
-Third-party art and audio are used under their own licenses and are not included here.
+The in-game credits include font notices for Nunito, Alegreya Sans, Pixelify Sans, M PLUS Rounded 1c, Noto Sans KR, Noto Sans SC, Jersey 15 and Liberation Sans.
