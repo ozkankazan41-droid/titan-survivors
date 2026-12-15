@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.titan.survivors&hl=tr">Google Play</a> ·  
   <a href="https://www.youtube.com/@titansurvivors">YouTube</a> ·
   <a href="https://www.tiktok.com/@titansurvivors">TikTok</a> ·
   <a href="https://ozkankazan41-droid.github.io/">Website</a>
